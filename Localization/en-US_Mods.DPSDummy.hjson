@@ -1,0 +1,20 @@
+Items: {
+	DummySummonItem: {
+		DisplayName: DPS Dummy Summon
+		Tooltip:
+			'''
+			Left click to summon/despawn a dummy at the cursor. 
+			Right click to cycle max HP.
+			'''
+		Tooltip2: Current HP: {0}
+	}
+}
+
+NPCs.DPSDummyNPC.DisplayName: DPS Dummy NPC
+
+ChatMessages: {
+	SetHP: Set max HP to {0}
+	DummyDespawn: DPS Dummy despawned
+	DummySpawn: DPS Dummy spawned (HP: {0})
+	DPSResult: Damage Taken: {0} / Time: {1}s -> DPS: {2}
+}

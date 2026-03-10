@@ -1,0 +1,6 @@
+This mod adds a dummy for measuring DPS that can be summoned with several health levels.
+When killed, the "damage received / number of seconds elapsed since the start of the attack" is sent to chat as DPS.
+This is my firstmod, so please let me know if you have any suggestions or find any bugs!
+
+[url=store.steampowered.com] Github [/url]
+[url=x.com/Anpan_april4] X [/url]

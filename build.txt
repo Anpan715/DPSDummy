@@ -1,0 +1,3 @@
+displayName = DPS Dummy
+author = Anpan715
+version = 0.1
